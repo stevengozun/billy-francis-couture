@@ -1,0 +1,22 @@
+/**
+ * Cloudflare Workers config for Billy Francis Couture.
+ * Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
+ *
+ * Run `npm run deploy` to build (via @opennextjs/cloudflare) and publish.
+ */
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "billy-francis-couture",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-03-25",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": ".open-next/assets"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // Runtime env vars + secrets are managed via `wrangler secret put`.
+  // See README.md → "Cloudflare deploy" for the list.
+}

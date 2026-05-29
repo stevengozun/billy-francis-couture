@@ -1,0 +1,23 @@
+# dependencies & build output
+node_modules
+.next
+out
+dist
+*.tsbuildinfo
+
+# cloudflare / opennext
+.open-next
+.wrangler
+cloudflare-env.d.ts
+
+# env
+.env*.local
+.dev.vars
+
+# editor / OS / agent
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+.claude
+*.log
